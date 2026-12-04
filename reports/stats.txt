@@ -1,0 +1,8 @@
+  File: sample-evidence/evidence1.txt
+  Size: 49        	Blocks: 8          IO Block: 4096   regular file
+Device: 0,59	Inode: 2419553     Links: 1
+Access: (0644/-rw-r--r--)  Uid: ( 1000/ stephen)   Gid: ( 1000/ stephen)
+Access: 2026-12-04 21:54:26.357588811 +0530
+Modify: 2026-12-04 21:55:08.699551106 +0530
+Change: 2026-12-04 21:55:08.699551106 +0530
+ Birth: 2026-12-04 21:54:26.357588811 +0530

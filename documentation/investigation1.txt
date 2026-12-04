@@ -1,0 +1,40 @@
+Examination of the file named evidence1.txt
+
+-Evidence-
+Filename: evidence1.txt
+Type: Text file (ASCII)
+
+-Examination-
+Tool 1: ExifTool
+Tool 2: file
+Tool 3: xxd
+
+outputs of all the three tools:
+
+
+1)Exiftool:
+ExifTool Version Number         : 13.55
+File Name                       : evidence1.txt
+Directory                       : sample-evidence
+File Size                       : 49 bytes
+File Modification Date/Time     : 2026:12:04 21:55:08+05:30
+File Access Date/Time           : 2026:12:04 21:54:26+05:30
+File Inode Change Date/Time     : 2026:12:04 21:55:08+05:30
+File Permissions                : -rw-r--r--
+File Type                       : TXT
+File Type Extension             : txt
+MIME Type                       : text/plain
+MIME Encoding                   : us-ascii
+Newlines                        : Unix LF
+Line Count                      : 2
+Word Count                      : 10
+
+
+2)file:
+sample-evidence/evidence1.txt: ASCII text
+
+
+3)xxd:
+00000000: 4361 7365 202d 2030 310a 4576 6964 656e  Case - 01.Eviden
+note:i used the length 16
+
